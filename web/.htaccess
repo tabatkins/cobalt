@@ -1,0 +1,5 @@
+AuthType Basic
+AuthName "cobalt"
+AuthBasicProvider file
+AuthUserFile /violet/cobalt-api/protected/.htpasswd
+Require valid-user
